@@ -47,7 +47,7 @@
 10. [**Laravel Hello World**](https://github.com/priandoyo/laravel-hello?utm_source=chatgpt.com) ([Live Demo at Render](https://laravel-hello.onrender.com/?utm_source=chatgpt.com)) — A simple PHP web application built with the Laravel framework. It demonstrates the development and deployment workflow using Google Cloud Shell, Composer, Git, GitHub, and Docker. The application source code is managed and version-controlled on GitHub, packaged into a Docker container, and deployed as a Render Web Service (28 Nov 2026)
 11. [**MiniVote**](https://github.com/priandoyo/minivote) ([Live Demo at Render](https://minivote.onrender.com)) — A Django-based community voting application featuring user registration, authentication, candidate management, one-person-one-vote validation, and real-time voting results with winner identification. Built using Python, Django, SQLite, Bootstrap, and Chart.js, developed in GitHub Codespaces, version-controlled on GitHub, and deployed as a Render Web Service (28 Nov 2026).
 12. [**MongoDB**](https://github.com/priandoyo/mongodb) MongoDB — A hands-on Python experiment exploring NoSQL document databases, flexible schemas, and querying nested data using MongoDB Atlas and Google Colab (29 Nov 2026)
-13. [**MongoDB Vector**](https://github.com/priandoyo/mongodb-vector/tree) MongoDB Vector Search — A hands-on experiment to explore PDF extraction, text embeddings, vector storage, and semantic search with MongoDB Atlas and Python (29 Nov 2026)
+13. [**MongoDB Vector**](https://github.com/priandoyo/mongodb-vector) MongoDB Vector Search — A hands-on experiment to explore PDF extraction, text embeddings, vector storage, and semantic search with MongoDB Atlas and Python (29 Nov 2026)
 
 ## Disclaimer
 
