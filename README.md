@@ -48,6 +48,7 @@
 11. [**MiniVote**](https://github.com/priandoyo/minivote) ([Live Demo at Render](https://minivote.onrender.com)) — A Django-based community voting application featuring user registration, authentication, candidate management, one-person-one-vote validation, and real-time voting results with winner identification. Built using Python, Django, SQLite, Bootstrap, and Chart.js, developed in GitHub Codespaces, version-controlled on GitHub, and deployed as a Render Web Service (28 Nov 2026).
 12. [**MongoDB**](https://github.com/priandoyo/mongodb) MongoDB — A hands-on Python experiment exploring NoSQL document databases, flexible schemas, and querying nested data using MongoDB Atlas and Google Colab (29 Nov 2026)
 13. [**MongoDB Vector**](https://github.com/priandoyo/mongodb-vector) MongoDB Vector Search — A hands-on experiment to explore PDF extraction, text embeddings, vector storage, and semantic search with MongoDB Atlas and Python (29 Nov 2026)
+14. [**FDS n8n**](https://github.com/priandoyo/fds-n8n) An experimental n8n-based fraud detection system integrating transaction analytics, AI-assisted insights, and automated audit workflows. 29 Nov 2026 (In Progress)
 
 ## Disclaimer
 
