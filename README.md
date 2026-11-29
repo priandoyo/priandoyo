@@ -29,6 +29,7 @@
 7. [**MiniFDS**](https://github.com/priandoyo/minifds) — A lightweight fraud detection system for identifying potentially fraudulent mobile banking transactions (24 Sep 2026)
 8. [**MiniLLM**](https://github.com/priandoyo/minillm) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/minillm/blob/main/MiniLLM_qween.ipynb)) — Lightweight LLM chatbot using Qwen3-0.6B (600 m parameters), demonstrating open-weight language model inference on CPU and GPU. *Python, PyTorch, Hugging Face Transformers, Gradio, Google Colab.* (22 Nov 2026)
 9. [**FoodDetect**](https://github.com/priandoyo/fooddetect-streamlit?utm_source=chatgpt.com) ([Live Demo at Streamlit](https://fooddetect.streamlit.app/?utm_source=chatgpt.com)) — AI-powered food image classification, compares CLIP, YOLO, and MobileNetV3-Small with model size, loading time, and inference performance metrics. *Python, PyTorch, CLIP, YOLO, MobileNetV3, Streamlit.* (28 Nov 2026)
+10. [**RecruitAudit**](https://github.com/priandoyo/recruitaudit) A Python-based recruitment audit exercise using the SAFE Framework to analyse sustainability, accuracy, fairness, and explainability across three synthetic bank recruitment datasets (29 Nov 2026)
 
 ## Security
 *Cybersecurity, IT governance, infrastructure, and software delivery.*
