@@ -14,7 +14,7 @@
 9. [**Scoreboard**](https://github.com/priandoyo/scoreboard) ([Live Demo at Render](https://scoreboard-7n18.onrender.com/)) — Workshop Quiz & Leaderboard, collects participant answers and ranks submissions by speed. *PHP, JavaScript, SQLite, Apache, Docker, Render.* (22 Nov 2026). First made with GitHub Copilot.
 10. [**TaskList**](https://github.com/priandoyo/tasklist) ([Live Demo at Render](https://tasklist-g7iw.onrender.com/index.php)) — Single-User Task Manager, manages personal tasks and completion status. *PHP, JSON, Apache, Docker, Render.* (22 Nov 2026)
 11. [**ScoreRank**](https://github.com/priandoyo/scorerank) ([Live Demo at GitHub Pages](https://priandoyo.github.io/scorerank/)) — Simple UI/UX prototypes and interface experiments (22 Nov 2026)
-12. [**Design**](https://github.com/priandoyo/design) — A collection of interactive web dashboard and UI design prototypes, built with HTML, CSS, and JavaScript (23 Nov 2026)
+12. [**Design**](https://github.com/priandoyo/design) — A collection of interactive web dashboard and UI design prototypes, built with HTML, CSS, and JavaScript. Demo in github.io (23 Nov 2026)
 13. [**Guestbook**](https://github.com/priandoyo/guestbook) ([Live Demo at Render](https://guestbook-s8du.onrender.com)) — Secure Multi-User Guestbook, supports user registration, login, and authenticated message posting. *Node.js, Express, SQLite.* (24 Nov 2026)
 
 ## Intelligence
