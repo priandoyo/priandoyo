@@ -1,4 +1,4 @@
-# Engineering, Intelligence & Security
+# Engineering, Security & Intelligence
 
 ## Engineering
 *Software engineering, application development, and web technologies.*
@@ -18,21 +18,6 @@
 13. [**Guestbook**](https://github.com/priandoyo/guestbook) ([Live Demo at Render](https://guestbook-s8du.onrender.com)) — Secure Multi-User Guestbook, supports user registration, login, and authenticated message posting. *Node.js, Express, SQLite.* (24 Nov 2026)
 14. [**MiniRecruit**](https://github.com/priandoyo/minirecruit) A simple recruitment web application built with Python Flask, Supabase, and PostgreSQL (29 Nov 2026)
 
-## Intelligence
-*Artificial intelligence, machine learning, and data science.*
-
-1. [**MiniScore**](https://github.com/priandoyo/miniscore) — A credit-scoring experiment demonstrating machine learning and decision-tree classification. (6 Jul 2025)
-2. Credit Default Prediction ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/miniscore/blob/main/models/creditdefault.ipynb)) — Logistic Regression model predicting loan default probability based on customer income and debt ratio (13 Jul 2025)
-3. [**MiniGDP**](https://github.com/priandoyo/minigdp) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/minigdp/blob/main/gdpmodel.ipynb)) — Python notebooks for economic modelling, econometric analysis, macroeconomic simulation, and machine-learning forecasting. (9 Aug 2025)
-4. [**CoffeePrediction**](https://github.com/priandoyo/coffeeprediction?utm_source=chatgpt.com) ([Google Colab Notebook](https://colab.research.google.com/github/priandoyo/coffeeprediction/blob/main/coffee_prediction.ipynb?utm_source=chatgpt.com)) — Predictive analytics  using Ordinary Least Squares (OLS) multiple linear regression *Python, Pandas, Statsmodels, NumPy, Google Colab.* (10 Aug 2025)
-5. [**FoodVision**](https://github.com/priandoyo/foodvision) — An AI-powered food image analysis project exploring classification, captioning, object detection, and segmentation using YOLO26n-cls (5.79 MB), original version in (31 Aug 2025)
-6. [**BSM**](https://github.com/priandoyo/bsm) A Python-based Bank Soundness Model (BSM) using RGEC indicators to score, classify, and visualize banking soundness (22 Sep 2025)
-7. [**SmartRecruit**](https://github.com/priandoyo/smartrecruit) — A machine-learning recruitment application exploring candidate screening, ML pipelines, and potential bias in automated decisions (9 Feb 2026)
-8. [**MiniFDS**](https://github.com/priandoyo/minifds) — A lightweight fraud detection system for identifying potentially fraudulent mobile banking transactions (24 Sep 2026)
-9. [**MiniLLM**](https://github.com/priandoyo/minillm) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/minillm/blob/main/MiniLLM_qween.ipynb)) — Lightweight LLM chatbot using Qwen3-0.6B (600 m parameters), demonstrating open-weight language model inference on CPU and GPU. *Python, PyTorch, Hugging Face Transformers, Gradio, Google Colab.* (22 Nov 2026)
-10. [**FoodDetect**](https://github.com/priandoyo/fooddetect-streamlit?utm_source=chatgpt.com) ([Live Demo at Streamlit](https://fooddetect.streamlit.app/?utm_source=chatgpt.com)) — AI-powered food image classification, compares CLIP, YOLO, and MobileNetV3-Small with model size, loading time, and inference performance metrics. *Python, PyTorch, CLIP, YOLO, MobileNetV3, Streamlit.* (28 Nov 2026)
-11. [**RecruitAudit**](https://github.com/priandoyo/recruitaudit) A Python-based recruitment audit exercise using the SAFE Framework to analyse sustainability, accuracy, fairness, and explainability across three synthetic bank recruitment datasets (29 Nov 2026)
-
 ## Security
 *Cybersecurity, IT governance, infrastructure, and software delivery.*
 
@@ -50,6 +35,22 @@
 12. [**MongoDB**](https://github.com/priandoyo/mongodb) MongoDB — A hands-on Python experiment exploring NoSQL document databases, flexible schemas, and querying nested data using MongoDB Atlas and Google Colab (29 Nov 2026)
 13. [**MongoDB Vector**](https://github.com/priandoyo/mongodb-vector) MongoDB Vector Search — A hands-on experiment to explore PDF extraction, text embeddings, vector storage, and semantic search with MongoDB Atlas and Python (29 Nov 2026)
 14. [**FDS n8n**](https://github.com/priandoyo/fds-n8n) An experimental n8n-based fraud detection system integrating transaction analytics, AI-assisted insights, and automated audit workflows. 29 Nov 2026 (In Progress)
+
+## Intelligence
+*Artificial intelligence, machine learning, and data science.*
+
+1. [**MiniScore**](https://github.com/priandoyo/miniscore) — A credit-scoring experiment demonstrating machine learning and decision-tree classification. (6 Jul 2025)
+2. Credit Default Prediction ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/miniscore/blob/main/models/creditdefault.ipynb)) — Logistic Regression model predicting loan default probability based on customer income and debt ratio (13 Jul 2025)
+3. [**MiniGDP**](https://github.com/priandoyo/minigdp) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/minigdp/blob/main/gdpmodel.ipynb)) — Python notebooks for economic modelling, econometric analysis, macroeconomic simulation, and machine-learning forecasting. (9 Aug 2025)
+4. [**CoffeePrediction**](https://github.com/priandoyo/coffeeprediction?utm_source=chatgpt.com) ([Google Colab Notebook](https://colab.research.google.com/github/priandoyo/coffeeprediction/blob/main/coffee_prediction.ipynb?utm_source=chatgpt.com)) — Predictive analytics  using Ordinary Least Squares (OLS) multiple linear regression *Python, Pandas, Statsmodels, NumPy, Google Colab.* (10 Aug 2025)
+5. [**FoodVision**](https://github.com/priandoyo/foodvision) — An AI-powered food image analysis project exploring classification, captioning, object detection, and segmentation using YOLO26n-cls (5.79 MB), original version in (31 Aug 2025)
+6. [**BSM**](https://github.com/priandoyo/bsm) A Python-based Bank Soundness Model (BSM) using RGEC indicators to score, classify, and visualize banking soundness (22 Sep 2025)
+7. [**SmartRecruit**](https://github.com/priandoyo/smartrecruit) — A machine-learning recruitment application exploring candidate screening, ML pipelines, and potential bias in automated decisions (9 Feb 2026)
+8. [**MiniFDS**](https://github.com/priandoyo/minifds) — A lightweight fraud detection system for identifying potentially fraudulent mobile banking transactions (24 Sep 2026)
+9. [**MiniLLM**](https://github.com/priandoyo/minillm) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/minillm/blob/main/MiniLLM_qween.ipynb)) — Lightweight LLM chatbot using Qwen3-0.6B (600 m parameters), demonstrating open-weight language model inference on CPU and GPU. *Python, PyTorch, Hugging Face Transformers, Gradio, Google Colab.* (22 Nov 2026)
+10. [**FoodDetect**](https://github.com/priandoyo/fooddetect-streamlit?utm_source=chatgpt.com) ([Live Demo at Streamlit](https://fooddetect.streamlit.app/?utm_source=chatgpt.com)) — AI-powered food image classification, compares CLIP, YOLO, and MobileNetV3-Small with model size, loading time, and inference performance metrics. *Python, PyTorch, CLIP, YOLO, MobileNetV3, Streamlit.* (28 Nov 2026)
+11. [**RecruitAudit**](https://github.com/priandoyo/recruitaudit) A Python-based recruitment audit exercise using the SAFE Framework to analyse sustainability, accuracy, fairness, and explainability across three synthetic bank recruitment datasets (29 Nov 2026)
+
 
 ## Disclaimer
 
