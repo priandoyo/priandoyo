@@ -27,9 +27,8 @@
 5. [**FoodDetect**](https://github.com/priandoyo/fooddetect-streamlit?utm_source=chatgpt.com) ([Live Demo at Streamlit](https://fooddetect.streamlit.app/?utm_source=chatgpt.com)) — AI-powered food image classification, compares CLIP, YOLO, and MobileNetV3-Small with model size, loading time, and inference performance metrics. *Python, PyTorch, CLIP, YOLO, MobileNetV3, Streamlit.* (28 Nov 2026)
 6. [**CoffeePrediction**](https://github.com/priandoyo/coffeeprediction?utm_source=chatgpt.com) ([Google Colab Notebook](https://colab.research.google.com/github/priandoyo/coffeeprediction/blob/main/coffee_prediction.ipynb?utm_source=chatgpt.com)) — Interactive predictive analytics demonstration using Ordinary Least Squares (OLS) multiple linear regression to estimate participant age based on daily coffee consumption and sugar preferences. *Python, Pandas, Statsmodels, NumPy, Google Colab.* (10 Aug 2025)
 7. [**SmartRecruit**](https://github.com/priandoyo/smartrecruit) — A machine-learning recruitment application exploring candidate screening, ML pipelines, and potential bias in automated decisions.
-
-9. [**MiniFDS**](https://github.com/priandoyo/minifds) — A lightweight fraud detection system for identifying potentially fraudulent mobile banking transactions (24 Sep 2026)
-10. [**MiniLLM**](https://github.com/priandoyo/minillm) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/minillm/blob/main/MiniLLM_qween.ipynb)) — Lightweight LLM chatbot using Qwen3-0.6B (600 million parameters), demonstrating open-weight language model inference on CPU and GPU. *Python, PyTorch, Hugging Face Transformers, Gradio, Google Colab.* (22 Nov 2026)
+8. [**MiniFDS**](https://github.com/priandoyo/minifds) — A lightweight fraud detection system for identifying potentially fraudulent mobile banking transactions (24 Sep 2026)
+9. [**MiniLLM**](https://github.com/priandoyo/minillm) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/minillm/blob/main/MiniLLM_qween.ipynb)) — Lightweight LLM chatbot using Qwen3-0.6B (600 million parameters), demonstrating open-weight language model inference on CPU and GPU. *Python, PyTorch, Hugging Face Transformers, Gradio, Google Colab.* (22 Nov 2026)
 
 ## Security
 *Cybersecurity, IT governance, infrastructure, and software delivery.*
