@@ -17,7 +17,7 @@
 12. [**Design**](https://github.com/priandoyo/design) ([Live Demo at Github.io](https://priandoyo.github.io/design/dashboard-suptech.html) — A collection of interactive web dashboard and UI design prototypes, built with HTML, CSS, and JavaScript. Demo in github.io (23 Nov 2026)
 13. [**Guestbook**](https://github.com/priandoyo/guestbook) ([Live Demo at Render](https://guestbook-s8du.onrender.com)) — Secure Multi-User Guestbook, supports user registration, login, and authenticated message posting. *Node.js, Express, SQLite.* (24 Nov 2026)
 14. [**MiniRecruit**](https://github.com/priandoyo/minirecruit) A simple recruitment web application built with Python Flask, Supabase, and PostgreSQL (29 Nov 2026)
-15. [**MultiRecruit**](https://github.com/priandoyo/multirecruit) Multi-channel recruitment (web and mobile) for managing job vacancies, candidates, applications, assessments, and hiring workflows (1 Des 2026)
+15. [**MultiRecruit**](https://github.com/priandoyo/multirecruit) MultiRecruit is a multi-channel recruitment system built with React + Vite (web), React Native + Expo (mobile), and Python + Flask (backend), integrated via shared REST APIs (1 Des 2026)
 
 
 ## Security
