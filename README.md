@@ -37,7 +37,8 @@
 12. [**MongoDB**](https://github.com/priandoyo/mongodb) MongoDB — A hands-on Python experiment exploring NoSQL document databases, flexible schemas, and querying nested data using MongoDB Atlas and Google Colab (29 Nov 2026)
 13. [**MongoDB Vector**](https://github.com/priandoyo/mongodb-vector) MongoDB Vector Search — A hands-on experiment to explore PDF extraction, text embeddings, vector storage, and semantic search with MongoDB Atlas and Python (29 Nov 2026)
 14. [**FDS n8n**](https://github.com/priandoyo/fds-n8n) An experimental n8n-based fraud detection system integrating transaction analytics, AI-assisted insights, and automated audit workflows. 29 Nov 2026 (In Progress)
-15. [**Facerecognition**](https://github.com/priandoyo/facerecognition) A Python-based face recognition demo using OpenCV, DeepFace, and FaceNet512 to explore biometric verification, facial similarity, and liveness detection in banking fraud prevention. 15 Dec 2026
+15. [**Facerecognition**](https://github.com/priandoyo/facerecognition) A Python-based face recognition demo using OpenCV, DeepFace, and FaceNet512 to explore biometric verification, facial similarity, and liveness detection in banking fraud prevention (15 Dec 2026)
+16. [**Facemorph**](https://github.com/priandoyo/facemorph) FaceMorph explores AI evasion in biometric security by blending facial images and testing how face-recognition models respond to synthetic inputs (15 Dec 2026)
 
 ## Intelligence
 *Artificial intelligence, machine learning, and data science.*
