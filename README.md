@@ -38,9 +38,9 @@
 13. [**MongoDB Vector**](https://github.com/priandoyo/mongodb-vector) MongoDB Vector Search — A hands-on experiment to explore PDF extraction, text embeddings, vector storage, and semantic search with MongoDB Atlas and Python (29 Nov 2026)
 14. [**FDS n8n**](https://github.com/priandoyo/fds-n8n) An experimental n8n-based fraud detection system integrating transaction analytics, AI-assisted insights, and automated audit workflows. 29 Nov 2026 (In Progress)
 15. [**FaceRecognition**](https://github.com/priandoyo/facerecognition) A Python-based face recognition demo using OpenCV, DeepFace, and FaceNet512 to explore biometric verification, facial similarity, and liveness detection in banking fraud prevention (15 Dec 2026)
-16. [**FaceMorph**](https://github.com/priandoyo/facemorph) FaceMorph explores AI evasion in biometric security by blending facial images and testing how face-recognition models respond to synthetic inputs (15 Dec 2026)
-17. [**TextExtract**](https://github.com/priandoyo/textextract) A text information extraction demonstration comparing simple Regex, advanced Regex, and LLM-based contextual extraction  OpenRouter API (15 Dec 2026)
-
+16. [**FaceMorph**](https://github.com/priandoyo/facemorph) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/facemorph/blob/main/facemorph.ipynb)) — An AI biometric security experiment exploring facial morphing, synthetic identity inputs, and face-recognition model evasion through image blending (15 Dec 2026)
+17. [**TextExtract**](https://github.com/priandoyo/textextract) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/textextract/blob/main/textextract.ipynb)) — A Python-based information extraction benchmark comparing simple Regex, advanced Regex, and LLM-powered contextual extraction using the OpenRouter API (15 Dec 2026)
+    
 ## Intelligence
 *Artificial intelligence, machine learning, and data science.*
 
