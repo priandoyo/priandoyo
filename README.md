@@ -55,7 +55,7 @@
 9. [**MiniLLM**](https://github.com/priandoyo/minillm) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/minillm/blob/main/MiniLLM_qween.ipynb)) — Lightweight LLM chatbot using Qwen3-0.6B (600 m parameters), demonstrating open-weight language model inference on CPU and GPU. *Python, PyTorch, Hugging Face Transformers, Gradio, Google Colab.* (22 Nov 2026)
 10. [**FoodDetect**](https://github.com/priandoyo/fooddetect-streamlit?utm_source=chatgpt.com) ([Live Demo at Streamlit](https://fooddetect.streamlit.app/?utm_source=chatgpt.com)) — AI-powered food image classification, compares CLIP, YOLO, and MobileNetV3-Small with model size, loading time, and inference performance metrics. *Python, PyTorch, CLIP, YOLO, MobileNetV3, Streamlit.* (28 Nov 2026)
 11. [**RecruitAudit**](https://github.com/priandoyo/recruitaudit) A Python-based recruitment audit exercise using the SAFE Framework to analyse sustainability, accuracy, fairness, and explainability across three synthetic bank recruitment datasets (29 Nov 2026)
-12.  [**LlmCompare**](https://github.com/priandoyo/llmcompare) ([Live Demo](https://colab.research.google.com/github/priandoyo/llmcompare/blob/main/llmcompare.ipynb)) A Python-based LLM benchmarking tool comparing multi-model API responses, latency, token usage, reliability, and inference costs via OpenRouter (15 Dec 2026)
+12.  [**LlmCompare**](https://github.com/priandoyo/llmcompare) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/llmcompare/blob/main/llmcompare.ipynb)) A Python-based LLM benchmarking tool comparing multi-model API responses, latency, token usage, reliability, and inference costs via OpenRouter (15 Dec 2026)
 
 
 ## Disclaimer
