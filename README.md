@@ -40,6 +40,7 @@
 15. [**FaceRecognition**](https://github.com/priandoyo/facerecognition) A Python-based face recognition demo using OpenCV, DeepFace, and FaceNet512 to explore biometric verification, facial similarity, and liveness detection in banking fraud prevention (15 Dec 2026)
 16. [**FaceMorph**](https://github.com/priandoyo/facemorph) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/facemorph/blob/main/facemorph.ipynb)) — An AI biometric security experiment exploring facial morphing, synthetic identity inputs, and face-recognition model evasion through image blending (15 Dec 2026)
 17. [**TextExtract**](https://github.com/priandoyo/textextract) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/textextract/blob/main/textextract.ipynb)) — A Python-based information extraction benchmark comparing simple Regex, advanced Regex, and LLM-powered contextual extraction using the OpenRouter API (15 Dec 2026)
+18. [**Credential**](https://github.com/priandoyo/credential) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/credential/blob/main/credential.ipynb)) — A Python-based hands-on API security workshop demonstrating customer credential, API key, and JWT compromise through simulated AlphaBank and NovaPay integrations (19 Dec 2026).
     
 ## Intelligence
 *Artificial intelligence, machine learning, and data science.*
