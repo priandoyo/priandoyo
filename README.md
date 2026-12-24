@@ -42,6 +42,7 @@
 17. [**TextExtract**](https://github.com/priandoyo/textextract) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/textextract/blob/main/textextract.ipynb)) — A Python-based information extraction benchmark comparing simple Regex, advanced Regex, and LLM-powered contextual extraction using the OpenRouter API (15 Dec 2026)
 18. [**Credential**](https://github.com/priandoyo/credential) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/credential/blob/main/credential.ipynb)) — A Python-based hands-on API security workshop demonstrating customer credential, API key, and JWT compromise through simulated AlphaBank and NovaPay integrations (19 Dec 2026).
 19. [**Locking**](https://github.com/priandoyo/locking) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/locking/blob/main/locking.ipynb)) — A Python-based hands-on ransomware workshop demonstrating file encryption, symmetric cryptography using Fernet, and data recovery through Google Colab (20 Dec 2026).
+20. [**Container**](https://github.com/priandoyo/container) ([Google Colab Notebook](https://github.com/priandoyo/container/blob/main/container.ipynb)) — A hands-on container security workshop covering Docker hardening, vulnerability scanning with Trivy, and runtime threat detection concepts (24 Dec 2026).
     
 ## Intelligence
 *Artificial intelligence, machine learning, and data science.*
