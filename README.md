@@ -1,4 +1,4 @@
-# Engineering, Security & Intelligence
+# Engineering, Infrastructure & Intelligence
 
 ## Engineering
 *Software engineering, application development, and web technologies.*
@@ -24,7 +24,7 @@
 19. [**HitCounter**](https://github.com/priandoyo/hitcounter) A Python Flask web application demonstrating **Redis** for real-time visitor counting and SQLite for periodic data persistence through an asynchronous background worker (26 Dec 2026).
 
 
-## Security
+## Infrastructure
 *Cybersecurity, IT governance, infrastructure, and software delivery.*
 
 1. [**Hello**](https://github.com/priandoyo/hello) — A collection of experiments demonstrations across different languages and tools (13 Mar 2021)
