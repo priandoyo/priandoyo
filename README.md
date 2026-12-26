@@ -20,7 +20,7 @@
 15. [**MultiRecruit**](https://github.com/priandoyo/multirecruit) MultiRecruit is a multi-channel recruitment system built with React + Vite (web), React Native + Expo (mobile), and Python + Flask (backend), integrated via shared REST APIs (1 Des 2026)
 16. [**AgeCalculator**](https://github.com/priandoyo/agecalculator) — A hands-on Python web application demonstrating native HTTP server development, HTTP GET requests, dynamic HTML generation, and application portability across Google Colab and Google Cloud Shell, including GitHub-based deployment, network port management, Colab proxy integration, and Cloud Shell Web Preview (25 Dec 2026).
 17. [**Health**](https://github.com/priandoyo/health) — A hands-on Python application demonstrating Flask REST API development, HTML/JavaScript frontend integration, JSON-based communication, virtual environment management, and deployment on Google Cloud Shell, including HTTP port management, CORS troubleshooting, authentication credentials, browser Developer Tools, and end-to-end application testing (26 Dec 2026).
-18. [**RunCalculator**](https://github.com/priandoyo/runcalculator) ([Live Demo at GitHub Pages](https://priandoyo.github.io/runcalculator/) — A simple running calculator for distance and pace conversion, built with HTML, CSS, and JavaScript. Deployed using GitHub Pages and GitHub Actions (26 Dec 2026).
+18. [**RunCalculator**](https://github.com/priandoyo/runcalculator) ([Live Demo at GitHub Pages](https://priandoyo.github.io/runcalculator/)) — A simple running calculator for distance and pace conversion, built with HTML, CSS, and JavaScript. Deployed using GitHub Pages and GitHub Actions (26 Dec 2026).
 
 
 ## Security
