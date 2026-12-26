@@ -21,7 +21,7 @@
 16. [**AgeCalculator**](https://github.com/priandoyo/agecalculator) — A hands-on Python web application demonstrating native HTTP server development, HTTP GET requests, dynamic HTML generation, and application portability across Google Colab and Google Cloud Shell, including GitHub-based deployment, network port management, Colab proxy integration, and Cloud Shell Web Preview (25 Dec 2026).
 17. [**Health**](https://github.com/priandoyo/health) — A hands-on Python application demonstrating Flask REST API development, HTML/JavaScript frontend integration, JSON-based communication, virtual environment management, and deployment on Google Cloud Shell, including HTTP port management, CORS troubleshooting, authentication credentials (26 Dec 2026).
 18. [**RunCalculator**](https://github.com/priandoyo/runcalculator) ([Live Demo at GitHub Pages](https://priandoyo.github.io/runcalculator/)) — A simple running calculator for distance and pace conversion, built with HTML, CSS, and JavaScript. Deployed using GitHub Pages and GitHub Actions (26 Dec 2026).
-19. [**HitCounter**](https://github.com/priandoyo/hitcounter) A Python Flask web application demonstrating Redis for real-time visitor counting and SQLite for periodic data persistence through an asynchronous background worker (26 Dec 2026).
+19. [**HitCounter**](https://github.com/priandoyo/hitcounter) A Python Flask web application demonstrating **Redis** for real-time visitor counting and SQLite for periodic data persistence through an asynchronous background worker (26 Dec 2026).
 
 
 ## Security
