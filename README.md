@@ -53,7 +53,7 @@
 ## Intelligence
 *Artificial intelligence, machine learning, and data science.*
 
-1. [**MiniScore**](https://github.com/priandoyo/miniscore) — A credit-scoring experiment demonstrating machine learning and decision-tree classification. (6 Jul 2025)
+1. [**MiniScore**](https://github.com/priandoyo/miniscore) — A credit-scoring experiment demonstrating machine learning and decision-tree classification. (5 Jul 2025)
 2. Credit Default Prediction ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/miniscore/blob/main/models/creditdefault.ipynb)) — Logistic Regression model predicting loan default probability based on customer income and debt ratio (13 Jul 2025)
 3. [**MiniGDP**](https://github.com/priandoyo/minigdp) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/minigdp/blob/main/gdpmodel.ipynb)) — Python notebooks for economic modelling, econometric analysis, macroeconomic simulation, and machine-learning forecasting. (9 Aug 2025)
 4. [**CoffeePrediction**](https://github.com/priandoyo/coffeeprediction?utm_source=chatgpt.com) ([Google Colab Notebook](https://colab.research.google.com/github/priandoyo/coffeeprediction/blob/main/coffee_prediction.ipynb?utm_source=chatgpt.com)) — Predictive analytics  using Ordinary Least Squares (OLS) multiple linear regression *Python, Pandas, Statsmodels, NumPy, Google Colab.* (10 Aug 2025)
