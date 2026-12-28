@@ -1,4 +1,4 @@
-# Engineering, Infrastructure & Intelligence
+# Engineering, Infrastructure & Data
 
 ## Engineering
 *Software engineering, application development, and web technologies.*
@@ -22,8 +22,6 @@
 17. [**Health**](https://github.com/priandoyo/health) — A hands-on Python application demonstrating Flask REST API development, HTML/JavaScript frontend integration, JSON-based communication, virtual environment management, and deployment on Google Cloud Shell, including HTTP port management, CORS troubleshooting, authentication credentials (26 Dec 2026).
 18. [**RunCalculator**](https://github.com/priandoyo/runcalculator) ([Live Demo at GitHub Pages](https://priandoyo.github.io/runcalculator/)) — A simple running calculator for distance and pace conversion, built with HTML, CSS, and JavaScript. Deployed using GitHub Pages and GitHub Actions (26 Dec 2026).
 19. [**HitCounter**](https://github.com/priandoyo/hitcounter) A Python Flask web application demonstrating **Redis** for real-time visitor counting and SQLite for periodic data persistence through an asynchronous background worker (26 Dec 2026).
-20. [**Warpgate**](https://github.com/priandoyo/warpgate) — Privileged Access Management (PAM) and SSH Bastion laboratory using Docker, Nginx, Ubuntu and **Warpgate** (28 Dec 2026).
-
 
 ## Infrastructure
 *Cybersecurity, IT governance, infrastructure, and software delivery.*
@@ -50,8 +48,9 @@
 20. [**Container**](https://github.com/priandoyo/container) ([Google Colab Notebook](https://github.com/priandoyo/container/blob/main/container.ipynb)) — Container security workshop covering Docker hardening, vulnerability scanning with Trivy, and runtime threat detection concepts (24 Dec 2026).
 21. [**Kubernetes**](https://github.com/priandoyo/kubernetes) ([Google Colab Notebook](https://github.com/priandoyo/kubernetes/blob/main/kubernetes.ipynb)) — Kubernetes & container security covering Docker, Kubernetes clusters, Deployments, Services, workload hardening, RBAC, NetworkPolicy, Secrets, and security assessment using Google Colab (24 Dec 2026).
 22. [**Minigateway**](https://github.com/priandoyo/minigateway) — API Server, API Gateway and Infrastructure Discovery laboratory using Flask, SQLite, Docker and **Kong Gateway**. (26 Dec 2026).
+23. [**Warpgate**](https://github.com/priandoyo/warpgate) — Privileged Access Management (PAM) and SSH Bastion laboratory using Docker, Nginx, Ubuntu and **Warpgate** (28 Dec 2026).
     
-## Intelligence
+## Data
 *Artificial intelligence, machine learning, and data science.*
 
 1. [**MiniScore**](https://github.com/priandoyo/miniscore) — A credit-scoring experiment demonstrating machine learning and decision-tree classification. (5 Jul 2025)
