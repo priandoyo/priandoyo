@@ -48,9 +48,9 @@
 19. [**Locking**](https://github.com/priandoyo/locking) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/locking/blob/main/locking.ipynb)) — A Python-based hands-on ransomware workshop demonstrating file encryption, symmetric cryptography using Fernet, and data recovery through Google Colab (20 Dec 2026).
 20. [**Container**](https://github.com/priandoyo/container) ([Google Colab Notebook](https://github.com/priandoyo/container/blob/main/container.ipynb)) — Container security workshop covering Docker hardening, vulnerability scanning with Trivy, and runtime threat detection concepts (24 Dec 2026).
 21. [**Kubernetes**](https://github.com/priandoyo/kubernetes) ([Google Colab Notebook](https://github.com/priandoyo/kubernetes/blob/main/kubernetes.ipynb)) — Kubernetes & container security covering Docker, Kubernetes clusters, Deployments, Services, workload hardening, RBAC, NetworkPolicy, Secrets, and security assessment using Google Colab (24 Dec 2026).
-22. [**Minigateway**](https://github.com/priandoyo/minigateway) — API Server, API Gateway and Infrastructure Discovery laboratory using Flask, SQLite, Docker and **Kong Gateway**. (26 Dec 2026).
-23. [**Warpgate**](https://github.com/priandoyo/warpgate) — Privileged Access Management (PAM) and SSH Bastion laboratory using Docker, Nginx, Ubuntu and **Warpgate** (28 Dec 2026).
-24. [**Conjur**](https://github.com/priandoyo/conjur) — Secrets Management using **CyberArk Conjur Open Source**, PostgreSQL, Nginxto manage application identities, define access policies, store database credentials, retrieve secrets through the Conjur REST API (1 Jan 2027).
+22. [**Minigateway**](https://github.com/priandoyo/minigateway) API Server, API Gateway and Infrastructure Discovery laboratory using Flask, SQLite, Docker and **Kong Gateway**. (26 Dec 2026).
+23. [**Warpgate**](https://github.com/priandoyo/warpgate) Privileged Access Management (PAM) and SSH Bastion laboratory using Docker, Nginx, Ubuntu and **Warpgate** (28 Dec 2026).
+24. [**Conjur**](https://github.com/priandoyo/conjur) Secrets Management using **CyberArk Conjur Open Source**, PostgreSQL, Nginx to manage application identities, define access policies, store database credentials, retrieve secrets through the Conjur REST API (1 Jan 2027).
     
 ## Data
 *Artificial intelligence, machine learning, and data science.*
