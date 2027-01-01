@@ -1,4 +1,4 @@
-# Engineering, Infrastructure & Data
+# Dev, Infra & Data
 
 ## Engineering
 *Software engineering, application development, and web technologies.*
