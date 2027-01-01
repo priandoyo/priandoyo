@@ -3,13 +3,13 @@
 ## Engineering
 *Software engineering, application development, and web technologies.*
 
-1. [**Archimate**](https://github.com/priandoyo/archimate) — Architecture Visualizer, maps enterprise applications, assets, code, and concepts. *Python, Google Colab.* (20 Dec 2016)
-2. [**MiniNews**](https://github.com/priandoyo/mininews) — News Reader, retrieves and displays articles from GitHub. *Python, Gradio, Hugging Face Spaces.* (6 Feb 2026)
+1. [**Archimate**](https://github.com/priandoyo/archimate) Architecture Visualizer, maps enterprise applications, assets, code, and concepts. *Python, Google Colab.* (20 Dec 2016)
+2. [**MiniNews**](https://github.com/priandoyo/mininews) News Reader, retrieves and displays articles from GitHub. *Python, Gradio, Hugging Face Spaces.* (6 Feb 2026)
 3. [**Recruit Laravel**](https://github.com/priandoyo/recruit-laravel?utm_source=chatgpt.com) — Recruitment checker using PHP, Laravel 12, SQLite, Eloquent ORM, Blade, GitHub, Composer, Laravel Artisan, GitHub Codespaces (17 Feb 2026)
-4. [**MiniPay**](https://github.com/priandoyo/minipay) — Payment Gateway, payment requests and transaction processing. *Node.js, Express, JavaScript.* (28 Feb 2026)
-5. [**MiniBank**](https://github.com/priandoyo/minibank) — Banking, manages bank accounts, balances, deposits, and transfers. *Python, Flask, SQLite.* (3 Oct 2026)
-6. [**TaskFlow**](https://github.com/priandoyo/taskflow) — Multi-User Task Manager, manages group assignments, task progress, and accountability. *PHP, SQLite, Bootstrap.* (25 Oct 2026)
-7. [**Visualizers**](https://github.com/priandoyo/visualizers) — Visualizes COBIT 2019 domains and generates editable PowerPoint diagrams. *Python, Matplotlib, Streamlit, python-pptx.* (20 Nov 2026)
+4. [**MiniPay**](https://github.com/priandoyo/minipay) Payment Gateway, payment requests and transaction processing. *Node.js, Express, JavaScript.* (28 Feb 2026)
+5. [**MiniBank**](https://github.com/priandoyo/minibank) Banking, manages bank accounts, balances, deposits, and transfers. *Python, Flask, SQLite.* (3 Oct 2026)
+6. [**TaskFlow**](https://github.com/priandoyo/taskflow) Multi-User Task Manager, manages group assignments, task progress, and accountability. *PHP, SQLite, Bootstrap.* (25 Oct 2026)
+7. [**Visualizers**](https://github.com/priandoyo/visualizers) Visualizes COBIT 2019 domains and generates editable PowerPoint diagrams. *Python, Matplotlib, Streamlit, python-pptx.* (20 Nov 2026)
 8. [**AuditFit**](https://github.com/priandoyo/auditfit) ([Live Demo at Streamlit](https://auditfit.streamlit.app/)) — Non-CRUD Rule-Based Assessment, evaluates auditor competency using experience, expertise, and exposure. *Python, Streamlit, Rule-Based Scoring, Streamlit Cloud.* (21 Nov 2026)
 9. [**Scoreboard**](https://github.com/priandoyo/scoreboard) ([Live Demo at Render](https://scoreboard-7n18.onrender.com/)) — Workshop Quiz & Leaderboard, collects participant answers and ranks submissions by speed. *PHP, JavaScript, SQLite, Apache, Docker, Render.* First made with GitHub Copilot. (22 Nov 2026)
 10. [**TaskList**](https://github.com/priandoyo/tasklist) ([Live Demo at Render](https://tasklist-g7iw.onrender.com/index.php)) — Single-User Task Manager, manages personal tasks and completion status. *PHP, JSON, Apache, Docker, Render.* (22 Nov 2026)
@@ -18,12 +18,12 @@
 13. [**Guestbook**](https://github.com/priandoyo/guestbook) ([Live Demo at Render](https://guestbook-s8du.onrender.com)) — Secure Multi-User Guestbook, supports user registration, login, and authenticated message posting. *Node.js, Express, SQLite.* (24 Nov 2026)
 14. [**MiniRecruit**](https://github.com/priandoyo/minirecruit) A simple recruitment web application built with Python Flask, Supabase, and PostgreSQL (29 Nov 2026)
 15. [**MultiRecruit**](https://github.com/priandoyo/multirecruit) MultiRecruit is a multi-channel recruitment system built with React + Vite (web), React Native + Expo (mobile), and Python + Flask (backend), integrated via shared REST APIs (1 Des 2026)
-16. [**AgeCalculator**](https://github.com/priandoyo/agecalculator) — A hands-on Python web application demonstrating native HTTP server development, HTTP GET requests, dynamic HTML generation, and application portability across Google Colab and Google Cloud Shell, including GitHub-based deployment, network port management, Colab proxy integration, and Cloud Shell Web Preview (25 Dec 2026).
-17. [**Health**](https://github.com/priandoyo/health) — A hands-on Python application demonstrating Flask REST API development, HTML/JavaScript frontend integration, JSON-based communication, virtual environment management, and deployment on Google Cloud Shell, including HTTP port management, CORS troubleshooting, authentication credentials (26 Dec 2026).
+16. [**AgeCalculator**](https://github.com/priandoyo/agecalculator) Python web application demonstrating native HTTP server development, HTTP GET requests, dynamic HTML generation, and application portability across Google Colab and Google Cloud Shell, including GitHub-based deployment, network port management, Colab proxy integration, and Cloud Shell Web Preview (25 Dec 2026).
+17. [**Health**](https://github.com/priandoyo/health) Python application demonstrating Flask REST API development, HTML/JavaScript frontend integration, JSON-based communication, virtual environment management, and deployment on Google Cloud Shell, including HTTP port management, CORS troubleshooting, authentication credentials (26 Dec 2026).
 18. [**RunCalculator**](https://github.com/priandoyo/runcalculator) ([Live Demo at GitHub Pages](https://priandoyo.github.io/runcalculator/)) — A simple running calculator for distance and pace conversion, built with HTML, CSS, and JavaScript. Deployed using GitHub Pages and GitHub Actions (26 Dec 2026).
 19. [**HitCounter**](https://github.com/priandoyo/hitcounter) A Python Flask web application demonstrating **Redis** for real-time visitor counting and SQLite for periodic data persistence through an asynchronous background worker (26 Dec 2026)
 20. [**GoBank**](https://github.com/priandoyo/gobank) A lightweight banking REST API built using **Golang**, demonstrating HTTP routing with `net/http`, account management, money transfers, transaction history, native compilation, and Docker multi-stage containerization (31 Dec 2026)
-21. [**BankGL**](https://github.com/priandoyo/bankgl) A lightweight Core Banking and General Ledger simulation built using Golang and PostgreSQL demonstrating customer accounts, deposits, withdrawals, fund transfers, double-entry bookkeeping, journal entries, GL balances, and SQL reconciliation (1 Jan 2027).
+21. [**BankGL**](https://github.com/priandoyo/bankgl) A lightweight Core Banking and General Ledger built using Golang and PostgreSQL demonstrating customer accounts, deposits, withdrawals, fund transfers, double-entry bookkeeping, journal entries, GL balances, and SQL reconciliation (1 Jan 2027).
 
 ## Infrastructure
 *Cybersecurity, IT governance, infrastructure, and software delivery.*
