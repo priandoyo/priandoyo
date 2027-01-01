@@ -23,6 +23,7 @@
 18. [**RunCalculator**](https://github.com/priandoyo/runcalculator) ([Live Demo at GitHub Pages](https://priandoyo.github.io/runcalculator/)) — A simple running calculator for distance and pace conversion, built with HTML, CSS, and JavaScript. Deployed using GitHub Pages and GitHub Actions (26 Dec 2026).
 19. [**HitCounter**](https://github.com/priandoyo/hitcounter) A Python Flask web application demonstrating **Redis** for real-time visitor counting and SQLite for periodic data persistence through an asynchronous background worker (26 Dec 2026)
 20. [**GoBank**](https://github.com/priandoyo/gobank) A lightweight banking REST API built using **Golang**, demonstrating HTTP routing with `net/http`, account management, money transfers, transaction history, native compilation, and Docker multi-stage containerization (31 Dec 2026)
+21. [**BankGL**](https://github.com/priandoyo/bankgl) A lightweight Core Banking and General Ledger simulation built using Golang and PostgreSQL demonstrating customer accounts, deposits, withdrawals, fund transfers, double-entry bookkeeping, journal entries, GL balances, and SQL reconciliation (1 Jan 2027).
 
 ## Infrastructure
 *Cybersecurity, IT governance, infrastructure, and software delivery.*
