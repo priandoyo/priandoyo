@@ -7,7 +7,7 @@
 2. [**MiniNews**](https://github.com/priandoyo/mininews) News Reader, retrieves and displays articles from GitHub. Python, Gradio, Hugging Face Spaces **First framework coding** (6 Feb 2026)
 3. [**Recruit Laravel**](https://github.com/priandoyo/recruit-laravel) Recruitment checker using PHP, Laravel 12, SQLite, Eloquent ORM, Blade, GitHub, Composer, Laravel Artisan, GitHub Codespaces (17 Feb 2026)
 4. [**MiniPay**](https://github.com/priandoyo/minipay) Payment Gateway, payment requests and transaction processing. Node.js, Express, JavaScript. (28 Feb 2026)
-5. [**MiniBank**](https://github.com/priandoyo/minibank) Banking, manages bank accounts, balances, deposits, and transfers. Python, Flask, SQLite. **(First speed coding 3 Oct 2026)**
+5. [**MiniBank**](https://github.com/priandoyo/minibank) Banking, manages bank accounts, balances, deposits, and transfers. Python, Flask, SQLite. **First speed coding** (3 Oct 2026)
 6. [**TaskFlow**](https://github.com/priandoyo/taskflow) Multi user task manager, manages group assignments, task progress, and accountability. PHP, SQLite, Bootstrap (25 Oct 2026)
 7. [**Visualizers**](https://github.com/priandoyo/visualizers) Visualizes COBIT 2019 domains and generates editable PowerPoint diagrams. Python, Matplotlib, Streamlit, python-pptx. (20 Nov 2026)
 8. [**AuditFit**](https://github.com/priandoyo/auditfit) ([Live Demo at Streamlit](https://auditfit.streamlit.app/)) Non-CRUD Rule-Based Assessment, evaluates auditor competency using experience, expertise, and exposure. *Python, Streamlit, Rule-Based Scoring, Streamlit Cloud.* (21 Nov 2026)
@@ -52,7 +52,7 @@
 22. [**Minigateway**](https://github.com/priandoyo/minigateway) API Server, API Gateway and Infrastructure Discovery laboratory using Flask, SQLite, Docker and **Kong Gateway**. (26 Dec 2026).
 23. [**Warpgate**](https://github.com/priandoyo/warpgate) Privileged Access Management (PAM) and SSH Bastion laboratory using Docker, Nginx, Ubuntu and **Warpgate** (28 Dec 2026).
 24. [**Conjur**](https://github.com/priandoyo/conjur) Secrets Management using **CyberArk Conjur Open Source**, PostgreSQL, Nginx to manage application identities, define access policies, store database credentials, retrieve secrets through the Conjur REST API (1 Jan 2027).
-25. [**GoHello**](https://github.com/priandoyo/gohello) Gohello A demonstration of Golang, Docker and Kubernetes using Dockerhub and Killercoda (1 Jan 2027)
+25. [**GoHello**](https://github.com/priandoyo/gohello) Gohello A demonstration of Golang, Docker and Kubernetes using **Dockerhub** and **Killercoda** (1 Jan 2027)
     
 ## Data
 *Artificial intelligence, machine learning, and data science.*
