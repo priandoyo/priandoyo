@@ -53,6 +53,7 @@
 23. [**Warpgate**](https://github.com/priandoyo/warpgate) Privileged Access Management (PAM) and SSH Bastion laboratory using Docker, Nginx, Ubuntu and **Warpgate** (28 Dec 2026).
 24. [**Conjur**](https://github.com/priandoyo/conjur) Secrets Management using **CyberArk Conjur**, PostgreSQL, Nginx to manage application identities, define access policies, store database credentials, retrieve secrets through the Conjur REST API (1 Jan 2027).
 25. [**GoHello**](https://github.com/priandoyo/gohello) Gohello A demonstration of Golang, Docker and Kubernetes using **Dockerhub** and **Killercoda** (1 Jan 2027)
+26. [**GoGrafana**](http://github.com/priandoyo/gografana) Go application with Docker Compose, collect application metrics with **Prometheus**, and visualize in **Grafana** (2 Jan 2027).
     
 ## Data
 *Artificial intelligence, machine learning, and data science.*
