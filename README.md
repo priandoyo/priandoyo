@@ -71,6 +71,8 @@
 10. [**FoodDetect**](https://github.com/priandoyo/fooddetect-streamlit?utm_source=chatgpt.com) ([Live Demo at Streamlit](https://fooddetect.streamlit.app)) AI-powered food image classification, compares CLIP, YOLO, and MobileNetV3-Small with model size, loading time, and inference performance metrics. Python, PyTorch, CLIP, YOLO, MobileNetV3, Streamlit. (28 Nov 2026)
 11. [**RecruitAudit**](https://github.com/priandoyo/recruitaudit) A Python-based recruitment audit exercise using the SAFE Framework to analyse sustainability, accuracy, fairness, and explainability across three synthetic bank recruitment datasets (29 Nov 2026)
 12.  [**LlmCompare**](https://github.com/priandoyo/llmcompare) ([Live Demo at Google Colab](https://colab.research.google.com/github/priandoyo/llmcompare/blob/main/llmcompare.ipynb)) A Python-based LLM benchmarking tool comparing multi-model API responses, latency, token usage, reliability, and inference costs via **OpenRouter** (15 Dec 2026)
+13.  [**BankStream**](https://github.com/priandoyo/bankstream) Go-based banking transaction REST API demonstrating deposit, withdrawal and transfer processing, SQLite persistence, and transaction data streaming concepts, with foundations for event-driven architecture. (2 Jan 2027)
+14.  [**BankKafka**](https://github.com/priandoyo/bankkafka) Go-based banking transaction messaging application demonstrating asynchronous event publishing and consumption using Apache Kafka, including topics, partitions, consumer groups, offsets, and JSON-encoded transaction messages. (2 Jan 2027)
 
 
 ## Disclaimer
